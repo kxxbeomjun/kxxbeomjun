@@ -17,12 +17,12 @@ My M.S. research focused on BEV perception and LiDAR-camera fusion.
 
 - **Neural Reconstruction**: 3D Gaussian Splatting for driving scene reconstruction and novel view synthesis
 - **Closed-Loop Simulation**: sensor simulation from real-world driving logs for end-to-end driving evaluation
-- **BEV Perception**: BEV map segmentation, LiDAR-camera fusion, knowledge distillation
 - **World Models**: world model based temporal fusion
+- **BEV Perception**: BEV map segmentation, LiDAR-camera fusion, knowledge distillation
 
 ## 💼 Experience
 
-**Hyundai Motor Company**, Research Engineer (Jan 2026 – Present) @ Autonomous Driving Center, AVP Division
+**Hyundai Motor Company**, Research Engineer (Jan 2026 – Present) 
 - Developing a closed-loop simulator based on 3D Gaussian Splatting neural reconstruction
 
 ## 🎓 Education
